@@ -1121,28 +1121,148 @@ const CATEGORIAS_VOTACION = {
 ],
 
   // LOTE FINAL 2
-  "Huella Digital": [],
-  "Mensaje del año": [],
-  "Sticker del año": [],
-  "Outfit del año": [],
-  "Objeto del año": [],
-  "Mejor personaje fuera de CT del año": [],
-  "Enemigo del año": [],
-  "Palabra/Frase del año": [],
-  "Mote del año": [],
-  "Broma del año": [],
+"Huella Digital": [
+  { nombre: "Que es lo que tienes yo no se", video: "fotos/huella digital/marioylab2.mp4", poster: "fotos/huella digital/marioylab2.jpeg" },
+  { nombre: "Fer bollycao", foto: "fotos/huella digital/fer.jpeg" },
+  { nombre: "Disney +", foto: "fotos/huella digital/marioylab1.jpeg" },
+  { nombre: "DJ Rulas", foto: "fotos/huella digital/rulas.jpeg" }
+],
+
+"Mensaje del año": [
+  { nombre: "Corto pero intenso (Lucia)", foto: "fotos/mensaje/lucia.jpeg" },
+  { nombre: "TecladoPro (Dario)", foto: "fotos/mensaje/darioyhugo.jpeg" },
+  { nombre: "Desayuno o merienda (Gamepro)", foto: "fotos/mensaje/hugo.jpeg" },
+  { nombre: "FactouPro (Ines y Gamepro)", foto: "fotos/mensaje/hugo2.jpeg" }
+],
+
+"Sticker del año": [
+  { nombre: "No Mas Tequila Por Favor", foto: "fotos/sticker/labrada.jpeg" },
+  { nombre: "Poru Israelita", foto: "fotos/sticker/poru.jpeg" },
+  { nombre: "Zipi Zape", foto: "fotos/sticker/hugo.jpeg" },
+  { nombre: "Fer free compresas", foto: "fotos/sticker/fer.jpeg" }
+],
+
+"Outfit del año": [
+  { nombre: "Los Popeyeros", foto: "fotos/outfit/popeyes.jpeg" },
+  { nombre: "Ivanpe Electricista", foto: "fotos/outfit/ivanpe.jpeg" },
+  { nombre: "El Abuelo Paco", foto: "fotos/outfit/poru.jpeg" },
+  { nombre: "Los Renos", foto: "fotos/outfit/daniylabrada.jpeg" }
+],
+
+"Objeto del año": [
+  { nombre: "Mesa de Mezclas de DJ Sistema", foto: "fotos/objeto/mesa.jpeg" },
+  { nombre: "Mechero de Gamepro", foto: "fotos/objeto/mechero.jpeg" },
+  { nombre: "Balon de Canarias", foto: "fotos/objeto/balon.jpeg" },
+  { nombre: "Manolo-Pinto (Alienigena)", foto: "fotos/objeto/manolo.jpeg" }
+],
+
+"Mejor personaje fuera de CT del año": [
+  { nombre: "Luisli", foto: "fotos/perosnajes/luisli.jpeg" },
+  { nombre: "Diego", foto: "fotos/perosnajes/diego.jpeg" },
+  { nombre: "Angel Madrid (Simba)", foto: "fotos/perosnajes/angel.jpeg" },
+  { nombre: "Carmen López", foto: "fotos/perosnajes/carmen.jpeg" }
+],
+
+"Enemigo del año": [
+  { nombre: "DJ Sistema", foto: "fotos/perosnajes/djsistema.jpeg" },
+  { nombre: "Yoryo", foto: "fotos/perosnajes/yoryo.jpeg" },
+  { nombre: "Roman", foto: "fotos/perosnajes/roman.jpeg" },
+  { nombre: "Adriyus", foto: "fotos/perosnajes/adriyus.jpeg" }
+],
+
+"Palabra/Frase del año": [
+  { nombre: "Raskyperro", foto: "fotos/palabra/raskiperro.png" },
+  { nombre: "Mai Bat", foto: "fotos/palabra/mai.png" },
+  { nombre: "No me godas", foto: "fotos/palabra/godas.png" },
+  { nombre: "Imposible, Imposible", foto: "fotos/palabra/imposible.png" }
+],
+
+"Mote del año": [
+  { nombre: "CachondoPro y PolloPro", foto: "fotos/mote/hugo.png" },
+  { nombre: "Simba", foto: "fotos/mote/simba.jpg" },
+  { nombre: "Sushi", foto: "fotos/mote/sushi.jpg" },
+  { nombre: "Mojadin", foto: "fotos/mote/mojadin.png" }
+],
+
+"Broma del año": [
+  { nombre: "Compra Entradas Alvama Ice (Ropas)", foto: "fotos/broma/alvama.jpg" },
+  { nombre: "Bajada pantalones Canarias", foto: "fotos/broma/pantalon.jpg" },
+  { nombre: "Tatoo Poru", foto: "fotos/broma/tatu.jpeg" },
+  { nombre: "Yinkana Camisetas Fer", foto: "fotos/broma/yinkana.jpeg" }
+],
 
   // LOTE FINAL 3
-  "Fail del año": [],
-  "Autistada del año": [],
-  "Fiesta del año": [],
-  "Foto del año": [],
-  "Video del año": [],
-  "Peor momento del año": [],
-  "Revelación del año": [],
-  "Mejor momento del año": [],
-  "Decepción del año": [],
-  "MVP del año": []
+"Fail del año": [
+  { nombre: "Guayadeque", foto: "fotos/fail/restaurante.jpg" },
+  { nombre: "Pantalones rotos de Ivanpe", foto: "fotos/fail/pantalones.png" },
+  { nombre: "CharcoPro en los karts", foto: "fotos/fail/charco.jpeg" },
+  { nombre: "Concurso de Burguers Fallido", foto: "fotos/fail/burguer.jpeg" }
+],
+
+"Autistada del año": [
+  { nombre: "Tik Tok Quevedo", video: "fotos/autistada/quevedo.mp4", poster: "fotos/autistada/quevedo.jpeg" },
+  { nombre: "Regalos Fervi, Lab, Ivanp y Marioda", foto: "fotos/autistada/regalos.png" },
+  { nombre: "Marco en Canarias", foto: "fotos/autistada/canarias.png" },
+  { nombre: "Tribu mierdoso de conductores", foto: "fotos/autistada/tribu.png" }
+],
+
+"Fiesta del año": [
+  { nombre: "Proyecto Y", foto: "fotos/fiesta/proyecto.jpeg" },
+  { nombre: "Arena Negra", foto: "fotos/fiesta/arena.jpeg" },
+  { nombre: "Carnavales", foto: "fotos/fiesta/carnaval.jpeg" },
+  { nombre: "Nochevieja", foto: "fotos/fiesta/nochevieja.jpeg" }
+],
+
+"Foto del año": [
+  { nombre: "Qloo Durmiente", foto: "fotos/fotos/marco.jpeg" },
+  { nombre: "Columnas", foto: "fotos/fotos/columna.jpeg" },
+  { nombre: "Las lagrimas de Iker", foto: "fotos/fotos/iker.jpeg" },
+  { nombre: "Pinguinos culeros", foto: "fotos/fotos/pinguinos.jpeg" }
+],
+
+"Video del año": [
+  { nombre: "Nazis borrachos", video: "videos/nazi.mp4", poster: "videos/posters/nazi.jpeg" },
+  { nombre: "Vuelta Lesiva Canarias", video: "videos/cochecanarias.mp4", poster: "videos/posters/vuelta.jpeg" },
+  { nombre: "Instagram/Realidad", video: "videos/quijote.mp4", poster: "videos/posters/quijote.jpeg" },
+  { nombre: "Pay to Lose", video: "videos/pay.mp4", poster: "videos/posters/pay.jpeg" }
+],
+
+"Peor momento del año": [
+  { nombre: "DJ Sistema estafador", foto: "fotos/p_momento/djsistema.png" },
+  { nombre: "Coche Volcado en Canarias", foto: "fotos/p_momento/coche.jpeg" },
+  { nombre: "Coche Vuelta Canarias", foto: "fotos/p_momento/vuelta.jpeg" },
+  { nombre: "Lucia y el cristal que se clavo en Pandorga", foto: "fotos/p_momento/herida.png" }
+],
+
+"Revelación del año": [
+  { nombre: "Lusilu", foto: "fotos/Lucia.jpeg" },
+  { nombre: "Poru", foto: "fotos/Poru.jpeg" },
+  { nombre: "Ikardo", foto: "fotos/iker.jpeg" },
+  { nombre: "Gamepro", foto: "fotos/gamepro.jpeg" }
+],
+
+"Mejor momento del año": [
+  { nombre: "Mundial España", foto: "fotos/m_momento/españa.jpeg" },
+  { nombre: "Lanzamiento de Hielos en Canarias", foto: "fotos/m_momento/hielos.jpeg" },
+  { nombre: "Carrera Dunas", foto: "fotos/m_momento/dunas.jpeg" },
+  { nombre: "Casa de María Previa Carnaval", foto: "fotos/m_momento/abuelas.jpeg" }
+],
+
+"Decepción del año": [
+  { nombre: "El Enano", foto: "fotos/fervico.jpeg" },
+  { nombre: "Toñaco", foto: "fotos/marco.jpeg" },
+  { nombre: "Lab El Viejo", foto: "fotos/labrada.jpeg" },
+  { nombre: "DaniGG", foto: "fotos/dani.jpeg" }
+],
+
+"MVP del año": [
+  { nombre: "Gamepro", foto: "fotos/gamepro.jpeg" },
+  { nombre: "Poru", foto: "fotos/Poru.jpeg" },
+  { nombre: "Asieras", foto: "fotos/asieras.jpeg" },
+  { nombre: "Rulillas", foto: "fotos/rulillas.jpeg" },
+  { nombre: "Lusilu", foto: "fotos/Lucia.jpeg" },
+  { nombre: "Darawayas", foto: "fotos/dario.jpeg" }
+]
 };
 
 /* ============================
@@ -1194,8 +1314,8 @@ const LOTES_VOTACION = [LOTE_VOTACION_1, LOTE_VOTACION_2, LOTE_VOTACION_3];
 // 👇 Lote activo de la VOTACIÓN FINAL (1, 2 o 3)
 // Cambias este número cuando quieras pasar de lote.
 let LOTE_VOTACION_ACTIVO = null;
-const MODO_PRUEBAS_VOTACION = true;
-const LOTE_PRUEBAS_VOTACION = 1;
+const MODO_PRUEBAS_VOTACION = false;
+const LOTE_PRUEBAS_VOTACION = 3;
 
 async function sincronizarLoteVotacionActivo() {
 
@@ -2075,8 +2195,10 @@ function openVideoLightbox(arg1, title = "") {
   video.src = src;
   video.load();
 
-  modal.hidden = false;
-  document.body.style.overflow = "hidden";
+  document.body.appendChild(modal);
+modal.style.removeProperty("display");
+modal.hidden = false;
+document.body.style.overflow = "hidden";
   if (title) video.setAttribute("aria-label", title);
 
   if (startAt > 0) {
@@ -5088,6 +5210,515 @@ construirSalaMuseo(2025);
 
   });
 
+
+})();
+
+/* ==========================================
+   VISOR DE NOMINADOS FINALES — JOSEMARI III
+========================================== */
+
+(() => {
+
+  const votacion = document.getElementById("votacion");
+  const menu = document.getElementById("menuPrincipal");
+
+  if (!votacion || !menu) return;
+  if (document.getElementById("nominados-finales")) return;
+
+  const categorias = LOTES_VOTACION.flat();
+
+  let categoriaActual = 0;
+
+  // ESTILOS DEL VISOR
+
+  const estilos = document.createElement("style");
+
+  estilos.textContent = `
+  /* SIMPLIFICAR MENÚ TRAS LAS VOTACIONES */
+
+nav.top .nav-actions button[onclick="mostrarSeccion('votacion-nominados')"],
+nav.top .nav-actions button[onclick="mostrarSeccion('votacion')"] {
+  display: none !important;
+}
+    #nominados-finales {
+      width: min(1100px, calc(100% - 32px));
+      box-sizing: border-box;
+      margin: 28px auto;
+      text-align: center;
+    }
+
+    .nf-subtitulo {
+      color: #b5d7e7;
+      margin-bottom: 25px;
+    }
+
+    .nf-controles {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 25px auto;
+      max-width: 650px;
+    }
+
+    #nf-selector {
+      flex: 1;
+      min-width: 0;
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid #7de3ff;
+      background: #08263d;
+      color: white;
+      font-family: inherit;
+    }
+
+    .nf-controles button {
+      margin: 0;
+      min-width: 42px;
+    }
+
+    .nf-controles button:disabled {
+      opacity: 0.35;
+      cursor: default;
+    }
+
+    #nominados-finales .nf-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .nf-tarjeta {
+      position: relative;
+      background: #08263d;
+      border: 1px solid rgba(125, 227, 255, 0.3);
+      border-radius: 15px;
+      overflow: hidden;
+      min-width: 0;
+    }
+
+    .nf-media {
+      display: block;
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      padding: 0;
+      margin: 0;
+      border: none;
+      overflow: hidden;
+      background: #031525;
+      cursor: pointer;
+    }
+
+    .nf-media img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .nf-media.nf-contain img {
+      object-fit: contain;
+    }
+
+    .nf-tarjeta p {
+      font-weight: bold;
+      padding: 12px 8px;
+      margin: 0;
+      color: white;
+      overflow-wrap: anywhere;
+      font-size: 0.9rem;
+    }
+
+    .nf-lupa {
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      background: rgba(0, 0, 0, 0.8);
+      padding: 7px;
+      border-radius: 8px;
+      color: white;
+    }
+
+    /* IMÁGENES COMPLETAS SIN RECORTES */
+
+#nominados-finales .nf-media {
+  aspect-ratio: 4 / 5;
+  background: #031525;
+  cursor: default;
+}
+
+#nominados-finales .nf-media img {
+  object-fit: contain;
+  object-position: center;
+}
+
+#nominados-finales button.nf-media {
+  cursor: pointer;
+}
+
+/* FLECHAS AZUL HIELO */
+
+#nf-anterior,
+#nf-siguiente {
+  background: linear-gradient(135deg, #0f4f6b, #1687a7) !important;
+  border: 1px solid #7de3ff !important;
+  color: white !important;
+  border-radius: 12px;
+  width: 46px !important;
+  min-width: 46px !important;
+  height: 46px;
+  padding: 0 !important;
+  flex-shrink: 0;
+}
+
+#nf-anterior:hover:not(:disabled),
+#nf-siguiente:hover:not(:disabled) {
+  background: #207d9b !important;
+}
+
+#nf-anterior:disabled,
+#nf-siguiente:disabled {
+  opacity: 0.35;
+}
+
+/* DESPLEGABLE */
+
+#nf-selector {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  min-height: 46px;
+}
+
+/* NAVEGACIÓN EXCLUSIVA PARA MÓVIL */
+
+@media (max-width: 768px) {
+
+  #nominados-finales .nf-controles {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  #nf-selector {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    font-size: 16px;
+  }
+
+  #nf-anterior,
+  #nf-siguiente {
+    grid-row: 2;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+}
+
+    @media (max-width: 768px) {
+      #nominados-finales .nf-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .nf-controles {
+        gap: 6px;
+      }
+    }
+  `;
+
+  document.head.appendChild(estilos);
+
+  // NUEVA SECCIÓN
+
+  const seccion = document.createElement("section");
+
+  seccion.id = "nominados-finales";
+  seccion.className = "seccion";
+  seccion.style.display = "none";
+
+  seccion.innerHTML = `
+    <h2>Nominados finales</h2>
+
+    <p class="nf-subtitulo">
+      Consulta todos los nominados de los Premios Josemari III.
+      Las votaciones permanecen cerradas.
+    </p>
+
+    <div class="nf-controles">
+
+      <button type="button" class="btn"
+              id="nf-anterior" aria-label="Categoría anterior">
+        ❮
+      </button>
+
+      <select id="nf-selector"
+              aria-label="Elegir categoría"></select>
+
+      <button type="button" class="btn"
+              id="nf-siguiente" aria-label="Categoría siguiente">
+        ❯
+      </button>
+
+    </div>
+
+    <div id="nf-contenido"></div>
+  `;
+
+  votacion.after(seccion);
+
+  // SELECTOR DE CATEGORÍAS
+
+  const selector = document.getElementById("nf-selector");
+
+  let indice = 0;
+
+  LOTES_VOTACION.forEach((lote, numero) => {
+
+    const grupo = document.createElement("optgroup");
+    grupo.label = `Lote ${numero + 1}`;
+
+    lote.forEach(categoria => {
+
+      const opcion = document.createElement("option");
+
+      opcion.value = indice++;
+      opcion.textContent = categoria;
+
+      grupo.appendChild(opcion);
+
+    });
+
+    selector.appendChild(grupo);
+
+  });
+
+  // MOSTRAR NOMINADOS
+
+  function pintarNominados() {
+
+    const categoria = categorias[categoriaActual];
+    const nominados = CATEGORIAS_VOTACION[categoria] || [];
+
+    selector.value = String(categoriaActual);
+
+    document.getElementById("nf-anterior").disabled =
+      categoriaActual === 0;
+
+    document.getElementById("nf-siguiente").disabled =
+      categoriaActual === categorias.length - 1;
+
+    const contenido = document.getElementById("nf-contenido");
+
+    contenido.innerHTML = "";
+
+    const cabecera = document.createElement("div");
+    cabecera.className = "cat-header";
+
+    const placa = document.createElement("img");
+    placa.className = "cat-badge";
+    placa.src = categoryImages[categoria] || DEFAULT_PLACA;
+    placa.alt = "";
+
+    const titulo = document.createElement("div");
+    titulo.className = "title-group";
+
+    const h2 = document.createElement("h2");
+    h2.textContent = categoria;
+
+    const descripcion = document.createElement("p");
+
+    descripcion.textContent =
+      `${categoriaActual + 1} de ${categorias.length} · ` +
+      `${nominados.length} nominados`;
+
+    titulo.append(h2, descripcion);
+    cabecera.append(placa, titulo);
+    contenido.appendChild(cabecera);
+
+    const grid = document.createElement("div");
+    grid.className = "nf-grid";
+
+    nominados.forEach(nom => {
+
+      const tarjeta = document.createElement("article");
+      tarjeta.className = "nf-tarjeta";
+
+      const necesitaLupa =
+  categoria === "Mensaje del año" ||
+  categoria === "Foto del año";
+
+const esInteractivo = Boolean(nom.video || necesitaLupa);
+
+const media = document.createElement(
+  esInteractivo ? "button" : "div"
+);
+
+media.className = "nf-media";
+
+if (esInteractivo) {
+  media.type = "button";
+}
+
+const imagen = document.createElement("img");
+
+imagen.src = nom.video ? nom.poster : nom.foto;
+imagen.alt = nom.nombre;
+imagen.loading = "lazy";
+
+media.appendChild(imagen);
+
+if (esInteractivo) {
+
+  const lupa = document.createElement("span");
+  lupa.className = "nf-lupa";
+  lupa.textContent = nom.video ? "▶" : "🔍";
+
+  media.appendChild(lupa);
+
+  media.setAttribute(
+    "aria-label",
+    (nom.video ? "Reproducir vídeo: " : "Ampliar imagen: ") +
+    nom.nombre
+  );
+
+  media.addEventListener("click", () => {
+
+    if (nom.video) {
+
+      openVideoLightbox({
+        src: nom.video,
+        poster: nom.poster,
+        title: nom.nombre,
+        startAt: 0,
+        autoPlay: true
+      });
+
+    } else {
+
+      openImageLightbox(nom.foto, nom.nombre);
+
+    }
+
+  });
+
+}
+
+const nombre = document.createElement("p");
+nombre.textContent = nom.nombre;
+
+tarjeta.append(media, nombre);
+grid.appendChild(tarjeta);
+
+    });
+
+    contenido.appendChild(grid);
+
+  }
+
+  // NAVEGACIÓN ENTRE CATEGORÍAS
+
+  selector.addEventListener("change", () => {
+
+    categoriaActual = Number(selector.value);
+    pintarNominados();
+
+  });
+
+  document.getElementById("nf-anterior")
+    .addEventListener("click", () => {
+
+      if (categoriaActual > 0) {
+
+        categoriaActual--;
+        pintarNominados();
+
+      }
+
+    });
+
+  document.getElementById("nf-siguiente")
+    .addEventListener("click", () => {
+
+      if (categoriaActual < categorias.length - 1) {
+
+        categoriaActual++;
+        pintarNominados();
+
+      }
+
+    });
+
+  // BOTÓN EN EL MENÚ PRINCIPAL
+
+  const botonMenu = document.createElement("button");
+
+  botonMenu.type = "button";
+  botonMenu.className = "btn";
+  botonMenu.textContent = "Nominados";
+
+  const botonVotacion = menu.querySelector(
+    "button[onclick=\"mostrarSeccion('votacion')\"]"
+  );
+
+  if (botonVotacion) {
+
+    botonVotacion.after(botonMenu);
+
+  } else {
+
+    menu.appendChild(botonMenu);
+
+  }
+
+  async function abrirNominados() {
+
+    await window.mostrarSeccion("nominados-finales");
+
+    if (seccion.style.display === "none") return;
+
+    pintarNominados();
+
+    menu.querySelectorAll(".nav-activo").forEach(boton => {
+
+      boton.classList.remove("nav-activo");
+
+    });
+
+    botonMenu.classList.add("nav-activo");
+
+  }
+
+  botonMenu.addEventListener("click", abrirNominados);
+
+  menu.addEventListener("click", evento => {
+
+    const pulsado = evento.target.closest("button");
+
+    if (pulsado && pulsado !== botonMenu) {
+
+      botonMenu.classList.remove("nav-activo");
+
+    }
+
+  });
+
+  // ACCESO DESDE LA VOTACIÓN FINAL
+
+  const botonConsulta = document.createElement("button");
+
+  botonConsulta.type = "button";
+  botonConsulta.className = "btn";
+  botonConsulta.textContent = "Ver todos los nominados";
+  botonConsulta.style.margin = "15px auto";
+  botonConsulta.style.display = "block";
+
+  botonConsulta.addEventListener("click", abrirNominados);
+
+  document.getElementById("votacionWrapper")
+    .before(botonConsulta);
 
 })();
 
